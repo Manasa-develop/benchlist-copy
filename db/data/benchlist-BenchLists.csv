@@ -1,0 +1,5 @@
+dc;employeeNumber;name;costCenter;platform;role;primarySkills;availability;pillarLead;benchStatus;resourceProposalStatus;comment;createdAt;createdBy;modifiedAt;modifiedBy
+KDNI;145825;Gopal Singh;KDNI-SAP-Tech;SAP;Analyst;IBP/SCM;100;Manohar;Yes;No;Available;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+KDNI;53997;Muzaffar Aly Khan Pathan;KDNI-SAP-Tech;SAP;Director;Leadership;100;Vijay;Yes;#N/A;Available;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+KDNI;156304;Vijay Simha K P;KDNI-SAP-Tech;SAP;Director;Leadership;100;;Yes;#N/A;Available;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+KDNI;172098;Vishwas Seetharam Kamath;KDNI-SAP-Tech;SAP;Associate Director;Leadership;100;Vijay;#N/A;#N/A;Available;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
